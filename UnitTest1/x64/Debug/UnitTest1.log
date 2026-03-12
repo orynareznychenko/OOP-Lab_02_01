@@ -1,0 +1,8 @@
+﻿  Number.cpp
+D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.1\ООП_РІ-13_Резниченко_ЛР-2.1\Number.cpp(120,29): warning C4244: 'initializing': conversion from 'double' to 'unsigned int', possible loss of data
+  (compiling source file '/ООП_РІ-13_Резниченко_ЛР-2.1/Number.cpp')
+  
+  ООП_РІ-13_Резниченко_ЛР-2.1.cpp
+  Generating Code...
+     Creating library D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.1\x64\Debug\UnitTest1.lib and object D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.1\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.1\x64\Debug\UnitTest1.dll

@@ -1,0 +1,5 @@
+﻿  Number.cpp
+D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.1\ООП_РІ-13_Резниченко_ЛР-2.1\Number.cpp(120,29): warning C4244: 'initializing': conversion from 'double' to 'unsigned int', possible loss of data
+  ООП_РІ-13_Резниченко_ЛР-2.1.cpp
+  Generating Code...
+  ООП_РІ-13_Резниченко_ЛР-2.1.vcxproj -> D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.1\x64\Debug\ООП_РІ-13_Резниченко_ЛР-2.1.exe
